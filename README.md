@@ -39,14 +39,3 @@ My primary tasks were to:
 1. Download the `.pbix` (Power BI) or `.xlsx` (Excel) file from this repository.
 2. Open it in your desktop application to interact with the live dashboard and slicers.# Autism Data Insights Dashboard
 
-## 📌 Project Overview
-This project focuses on analyzing behavioral datasets to uncover key engagement trends in children with autism. By cleaning raw behavioral metrics and creating interactive visualizations, this dashboard provides educators and therapists with data-driven insights to tailor better learning experiences.
-
-
-* **Documentation:** Markdown (VS Code)
-
----
-
-## 📂 How to View the Project
-1. Download the `.pbix` (Power BI) or `.xlsx` (Excel) file from this repository.
-2. Open it in your desktop application to interact with the live dashboard and slicers.
